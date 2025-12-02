@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+.leaflet-control-attribution {
+    display: none;
+  }
+
+@layer base {
+  html {
+    font-family: 'Montserrat', sans-serif;
+  }
+}
